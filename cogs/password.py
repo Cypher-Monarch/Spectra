@@ -1,6 +1,5 @@
 # Imports
 import random
-from turtle import title
 
 import discord
 from discord import app_commands
