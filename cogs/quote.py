@@ -1,8 +1,9 @@
-#The modules we are going to require for random quotes
+# Imports
 import random
+
 import discord
-from discord.ext import commands
 from discord import app_commands
+from discord.ext import commands
 
 quotes = (
     "Life is what happens when you're busy making other plans. – John Lennon",
@@ -98,22 +99,34 @@ quotes = (
     "Success is not in what you have, but who you are. – Bo Bennett",
     "You are never too old to set another goal or to dream a new dream. – C.S. Lewis",
     "Believe in yourself and all that you are. Know that there is something inside you that is greater than any obstacle. – Christian D. Larson",
-    "Dream big and dare to fail - Norman Vaughan"
-    ) #Tuple containing the quotes
+    "Dream big and dare to fail - Norman Vaughan",
+)  # Tuple containing the quotes
 
-#Definition of a class named quote
-class quote(commands.Cog):                                                      # Links the command file to the command handler
-    def __init__(self, bot):                                                    # Initalises the bot to itself
+
+# Definition of a class named quote
+class quote(commands.Cog):  # Links the command file to the command handler
+    def __init__(self, bot):  # Initalises the bot to itself
         self.bot = bot
 
-    @commands.Cog.listener()                                                    # Registers a listener for events (enables the cog to respond to Discord events)
-    async def on_ready(self):                                                   # This one is just for confirming that the command has been loaded (Prints it in terminal itself)
-        print('Quotes loaded')
+    @commands.Cog.listener()  # Registers a listener for events (enables the cog to respond to Discord events)
+    async def on_ready(
+        self,
+    ):  # This one is just for confirming that the command has been loaded (Prints it in terminal itself)
+        print("Quotes loaded")
 
-    @app_commands.command(name = "quote", description = "Sends a random quote") # The bot is initialised to command /info
-    async def quote(self, interaction: discord.Interaction):                    # The parameters are basically the bot initialisation and the location of interaction with the bot
-        randomQuote = random.choice(quotes)                                     # Selects random quote
-        await interaction.response.send_message(f"`{randomQuote}`")             # Sends the quote via discord
+    @app_commands.command(
+        name="quote", description="Sends a random quote"
+    )  # The bot is initialised to command /info
+    async def quote(
+        self, interaction: discord.Interaction
+    ):  # The parameters are basically the bot initialisation and the location of interaction with the bot
+        randomQuote = random.choice(quotes)  # Selects random quote
+        await interaction.response.send_message(
+            f"`{randomQuote}`"
+        )  # Sends the quote via discord
 
-async def setup(bot):                                                           # Marks the end of the command and adds it to a folder called _pycache_
+
+async def setup(
+    bot,
+):  # Marks the end of the command and adds it to a folder called _pycache_
     await bot.add_cog(quote(bot))
