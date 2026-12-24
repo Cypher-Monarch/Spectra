@@ -21,27 +21,26 @@ class Help(commands.Cog):  # Links the command file to the command handler
         self, interaction: discord.Interaction
     ):  # The parameters are basically the bot initialisation and the location of interaction with the bot
         Commands = """
-`/calc`: Calculator on discord!!
-`/cf`: Sends random chemical formula!!
-`/cypher`: Encodes your message into a super secret code!!
-`/decypher`: Decodes your message using a super secret code!!
-`/color`: Sends random color in hex or rgb format!!
-`/everything`: A little bit of everything in one command!!
+`/calc`: Calculator on discord!
+`/cf`: Sends a random chemical formula!
+`/cypher`: Encodes your message into a super secret code!
+`/decypher`: Decodes your message using a super secret code!
+`/color`: Sends random color in hex or rgb format!
+`/everything`: A little bit of everything in one command!
 `/font`: Generate a fancier font through your input!
-`/food`: Generate a random food item based on a nutrient you want!!
-`/img`: Random image based on number input!!
-`/info`: Know about the Developers and Version of the bot!!
-`/iss`: Sends the geological location of the ISS!!
-`/music`: Sends random music genre!!
-`/nasa`: Sends NASA's Picture of the Day!!
-`/password`: Generate random password!!
-`/ping`: Sends the time it takes your message to reach spectra!
-`/quote`: Sends a random quote!!
-`/rev`: Reverses a user given string!!
-`/r-img`: Sends random Reddit pictures from r/landscapes subreddit!!
-`/s-info`: Provides information of the server!!
-`/tv`: Random TV series!!
-`/wiki`: Sends random wiki article!!
+`/food`: Generate a random food item based on a nutrient you want!
+`/img`: Random image based on number input!
+`/info`: About the developers of the bot!
+`/iss`: Sends the geological location, of the ISS!
+`/music`: Sends a random music genre!
+`/nasa`: Sends NASA's "A Picture of the Day"!
+`/password`: Generate a random password!
+`/ping`: Sends the bot ping!
+`/quote`: Sends a random quote!
+`/rev`: Reverses a user-provided string!
+`/s-info`: Provides information of the server!
+`/tv`: Random TV series!
+`/wiki`: Sends random Wikipedia article!
 """
 
         embed = discord.Embed(
