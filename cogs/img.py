@@ -29,7 +29,7 @@ class Img(commands.Cog):  # Links the command file to the command handler
 
         # Create an embed for the image response
         embed = discord.Embed(
-            title="Your image has been generated",  # Title of the embed
+            title="Image",  # Title of the embed
             description=f"The key for this image is: `{seed}`",  # Description containing the seed number
             color=discord.Color.purple(),  # Color of the embed
         )
