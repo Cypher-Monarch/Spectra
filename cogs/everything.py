@@ -124,7 +124,7 @@ class Everything(commands.Cog):  # Links the command file to the command handler
             "Colour (visible on the embed!)": f"[RGB: {r},{g},{b}]",
         }
 
-        result = "\n".join(f"{key}: {value}" for key, value in container.items())
+        result = "\n".join(f"**{key}**: {value}" for key, value in container.items())
         everything = discord.Embed(
             title="Everything!",
             description=f"{result}",
