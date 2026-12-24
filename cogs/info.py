@@ -26,7 +26,6 @@ class Info(commands.Cog):  # Links the command file to the command handler
             "Developers": "CypherMonarch & noxlux",
             "Development Focus": "Multipurpose Discord Bot",
             "Last updated on": "24-12-2026",
-            "Latest Version": "R2.B3.P1.GX",
         }
         # Iteratively accesses and formats the keys (titles) and values (The descriptions) of the dictionary
         result = "\n".join(f"{key}: {value}" for key, value in devinfo.items())
