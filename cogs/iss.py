@@ -41,10 +41,6 @@ class Iss(commands.Cog):  # Links the command file to the command handler
             description=f"{result}",  # Description containing the location info
             color=discord.Color(0x6A0DAD),  # Color of the embed
         )
-        # Sets an image for the embed
-        embed.set_image(
-            url="https://img.pikbest.com/wp/202405/nasa-spectacular-view-of-international-space-station-orbiting-planet-earth-with-s-3d-rendering_9833209.jpg!w700wp"
-        )
         # Sends the embed response to the interaction
         await interaction.response.send_message(embed=embed)
 
